@@ -1,0 +1,4 @@
+project_id = "cnulxjjlmtmuydgamhig"
+
+[functions.save-progress]
+verify_jwt = false
